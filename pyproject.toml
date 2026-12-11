@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ray-actor-restart-validator"
+version = "1.0.0"
+description = "Deterministic generation-fenced Ray actor restart and object lineage validator"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["ray_actor_restart*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
